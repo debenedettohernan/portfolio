@@ -42,3 +42,7 @@ next-env.d.ts
 .vscode/
 .idea/
 linkedin.pdf
+.impeccable
+PRODUCT.md
+.cursor
+DESIGN.md
