@@ -1,3 +1,5 @@
+import { DigitalTwinChat } from "./components/DigitalTwinChat";
+
 const capabilities = [
   "Java",
   "Spring Boot",
@@ -67,6 +69,7 @@ export default function Home() {
           <div className="nav-links">
             <a href="#perfil">Perfil</a>
             <a href="#experiencia">Experiencia</a>
+            <a href="#gemelo-digital">IA Chat</a>
             <a href="#portfolio">Portfolio</a>
             <a href="mailto:hernan.debenedetto@hotmail.com">Contacto</a>
           </div>
@@ -187,6 +190,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <DigitalTwinChat />
 
       <section className="portfolio-section shell" id="portfolio">
         <div>
